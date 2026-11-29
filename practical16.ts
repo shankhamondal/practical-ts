@@ -1,11 +1,11 @@
 let studentData = [
   {
-    Name: "John",
+    name: "John",
     age: 20,
     mark: 35,
   },
   {
-    Name: "Babu",
+    name: "Babu",
     age: 22,
     mark: 25,
   },
@@ -27,4 +27,4 @@ const resultGenerator = (
   }
 };
 
-studentData.map(({ Name, age, mark }) => resultGenerator(Name, age, mark));
+studentData.map(({ name, age, mark }) => resultGenerator(name, age, mark));
