@@ -9,4 +9,4 @@ console.log(`${number} X 6  = ${number * 6}`);
 console.log(`${number} X 7  = ${number * 7}`);
 console.log(`${number} X 8  = ${number * 8}`);
 console.log(`${number} X 9  = ${number * 9}`);
-console.log(`${number} X 10  = ${number * 10}`);
+console.log(`${number} X 10 = ${number * 10}`);
