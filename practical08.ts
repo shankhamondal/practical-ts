@@ -1,4 +1,4 @@
-let userobject: {
+let userObject: {
   Name: string;
   marks: number;
 } = {
@@ -6,8 +6,8 @@ let userobject: {
   marks: 26,
 };
 
-if (userobject.marks >= 35) {
-  console.log(`Congratulation ${userobject.Name}! You passed the EXAM.`);
+if (userObject.marks >= 35) {
+  console.log(`Congratulation ${userObject.Name}! You passed the EXAM.`);
 } else {
-  console.log(`Sorry ${userobject.Name}! You failed the EXAM.`);
+  console.log(`Sorry ${userObject.Name}! You failed the EXAM.`);
 }

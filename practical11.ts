@@ -1,31 +1,31 @@
-let User: {
-  Name: string;
-  Role: string;
+let user: {
+  name: string;
+  role: string;
 } = {
-  Name: "Babu",
-  Role: "User",
+  name: "Babu",
+  role: "User",
 };
 
-switch (User.Role) {
+switch (user.role) {
   case "Admin":
     console.log(
-      `Hello ${User.Name} ! You have full access of the application.`,
+      `Hello ${user.name} ! You have full access of the application.`,
     );
     break;
   case "Editor":
     console.log(
-      `Hello ${User.Name} ! You have edit & view only access of the application.`,
+      `Hello ${user.name} ! You have edit & view only access of the application.`,
     );
     break;
   case "User":
     console.log(
-      `Hello ${User.Name} ! You have edit & view only access of the application.`,
+      `Hello ${user.name} ! You have edit & view only access of the application.`,
     );
     break;
 
   default:
     console.log(
-      `Hello ${User.Name} ! You don't have any access to the application.`,
+      `Hello ${user.name} ! You don't have any access to the application.`,
     );
     break;
 }

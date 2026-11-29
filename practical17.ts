@@ -1,13 +1,13 @@
 let userObject: {
-  fullname: string;
+  fullName: string;
   age: number;
   gender: string;
-  phonenumber: string;
+  phoneNumber: string;
 } = {
-  fullname: "Shankha Mondal",
+  fullName: "Shankha Mondal",
   age: 20,
   gender: "Male",
-  phonenumber: "9749025576",
+  phoneNumber: "9749025576",
 };
 
 let delayTime: number = 2000;
@@ -15,8 +15,8 @@ console.log(`Your details will be shawn in ${delayTime / 1000} seconds.`);
 console.log("----------------------------------------");
 
 setTimeout(() => {
-  console.log(`Full Name : ${userObject.fullname}`);
+  console.log(`Full Name : ${userObject.fullName}`);
   console.log(`Age : ${userObject.age}`);
   console.log(`Gender : ${userObject.gender}`);
-  console.log(`Phone Number : ${userObject.phonenumber}`);
+  console.log(`Phone Number : ${userObject.phoneNumber}`);
 }, delayTime);

@@ -1,29 +1,29 @@
-let User: {
-  Name: string;
-  Role: string;
+let user: {
+  name: string;
+  role: string;
 } = {
-  Name: "Babu",
-  Role: "Admin",
+  name: "Babu",
+  role: "Admin",
 };
 
-if (User.Role === "Admin" || User.Role === "Editor" || User.Role === "User") {
-  if (User.Role === "Admin") {
+if (user.role === "Admin" || user.role === "Editor" || user.role === "User") {
+  if (user.role === "Admin") {
     console.log(
-      `Hello ${User.Name} ! You have full access of the application.`,
+      `Hello ${user.name} ! You have full access of the application.`,
     );
   }
-  if (User.Role === "Editor") {
+  if (user.role === "Editor") {
     console.log(
-      `Hello ${User.Name} ! You have edit & view only access of the application.`,
+      `Hello ${user.name} ! You have edit & view only access of the application.`,
     );
   }
-  if (User.Role === "User") {
+  if (user.role === "User") {
     console.log(
-      `Hello ${User.Name} ! You have edit & view access of the application.`,
+      `Hello ${user.name} ! You have edit & view access of the application.`,
     );
   }
 } else {
   console.log(
-    `Hello ${User.Name} ! You don't have any access to the application`,
+    `Hello ${user.name} ! You don't have any access to the application`,
   );
 }

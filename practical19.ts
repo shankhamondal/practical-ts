@@ -16,4 +16,5 @@ const tableGenerator = (
     }
   }, intervalTime);
 };
+
 tableGenerator(3, 10, 1000);

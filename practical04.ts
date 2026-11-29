@@ -1,4 +1,4 @@
-let userobject: {
+let userObject: {
   fullName: string;
   Age: string;
   Gender: string;
@@ -10,7 +10,7 @@ let userobject: {
   phoneNumber: "9749025576",
 };
 
-console.log(`FullName: ${userobject.fullName}`);
-console.log(`Age: ${userobject.Age}`);
-console.log(`Gender: ${userobject.Gender}`);
-console.log(`Phone Number: ${userobject.phoneNumber}`);
+console.log(`FullName: ${userObject.fullName}`);
+console.log(`Age: ${userObject.Age}`);
+console.log(`Gender: ${userObject.Gender}`);
+console.log(`Phone Number: ${userObject.phoneNumber}`);

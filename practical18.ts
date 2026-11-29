@@ -6,11 +6,15 @@ console.log("------------------------");
 
 let start = startCount;
 
-const counter = setInterval(() => {
-  if (start <= endtCount) {
-    console.log(`Count: ${start}`);
-    start++;
-  } else {
-    clearInterval(counter);
-  }
-}, intervalTime);
+const counter = setInterval(
+  () => {
+    if (start <= endtCount) {
+      console.log(`Count: ${start}`);
+      start++;
+    } else {
+      clearInterval(counter);
+    }
+  },
+
+  intervalTime,
+);

@@ -1,5 +1,5 @@
-let Discountrate: number = 20;
-let Productdata = [
+let discountRate: number = 20;
+let productData = [
   {
     Name: "Laptop",
     price: 30000,
@@ -13,19 +13,19 @@ let Productdata = [
     price: 1500,
   },
 ];
-const DiscountCalculator = (
+const discountCalculator = (
   discount: number,
-  Productname: string,
-  Productprice: number,
+  productName: string,
+  productPrice: number,
 ) => {
-  let Discountprice = (Productprice * discount) / 100;
+  let discountPrice = (productPrice * discount) / 100;
   console.log(
-    `${Productname}: ${Productprice}/- (Discount:-${Discountprice}/-) = ${Productprice - Discountprice}/-`,
+    `${productName}: ${productPrice}/- (Discount:-${discountPrice}/-) = ${productPrice - discountPrice}/-`,
   );
 };
 
-console.log(`Flat Discount Rate:${Discountrate}% `);
+console.log(`Flat Discount Rate:${discountRate}% `);
 
-Productdata.map(({ Name, price }) =>
-  DiscountCalculator(Discountrate, Name, price),
+productData.map(({ Name, price }) =>
+  discountCalculator(discountRate, Name, price),
 );
